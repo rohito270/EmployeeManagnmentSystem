@@ -70,7 +70,7 @@ Run `EmployeeApplication` from STS/Eclipse (or via Maven):
 bash
 ./mvnw spring-boot:run
 
-Runs on `http://localhost:8080`.
+Runs on `http://localhost:2809`.
 
 ### 3. Frontend (React + Vite)
 bash
